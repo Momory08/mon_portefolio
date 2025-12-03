@@ -1,0 +1,54 @@
+.language-switcher {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.language-switcher:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.language-switcher:active {
+  transform: translateY(0);
+}
+
+.lang-flag {
+  font-size: 1.2rem;
+  animation: rotate 0.3s ease;
+}
+
+.lang-code {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .language-switcher {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .lang-flag {
+    font-size: 1rem;
+  }
+}

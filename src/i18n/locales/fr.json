@@ -1,0 +1,57 @@
+{
+  "common": {
+    "loading": "Chargement",
+    "welcome": "Bienvenue",
+    "cvPdf": "CV PDF"
+  },
+  "navbar": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "blog": "Blog",
+    "testimonials": "Témoignages",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Salut, je suis",
+    "subtitle": "Développeur Full Stack",
+    "description": "Créer des expériences numériques incroyables avec les technologies modernes",
+    "contactBtn": "Me Contacter",
+    "projectsBtn": "Voir Mes Projets"
+  },
+  "about": {
+    "title": "À Propos de Moi",
+    "description": "Je suis un développeur passionné par les technologies web modernes. J'adore créer des applications belles, fonctionnelles et conviviales."
+  },
+  "skills": {
+    "title": "Mes Compétences",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Outils & Autres"
+  },
+  "projects": {
+    "title": "Mes Projets",
+    "viewMore": "Voir Plus",
+    "technologies": "Technologies"
+  },
+  "blog": {
+    "title": "Derniers Articles",
+    "readMore": "Lire Plus"
+  },
+  "testimonials": {
+    "title": "Avis des Clients"
+  },
+  "contact": {
+    "title": "Me Contacter",
+    "message": "N'hésitez pas à me contacter pour toute question",
+    "email": "Email",
+    "phone": "Téléphone",
+    "sendMessage": "Envoyer un Message"
+  },
+  "footer": {
+    "copyright": "© 2025 KANDE. Tous droits réservés.",
+    "followMe": "Me Suivre",
+    "links": "Liens Rapides"
+  }
+}

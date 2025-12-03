@@ -1,0 +1,57 @@
+{
+  "common": {
+    "loading": "Loading",
+    "welcome": "Welcome",
+    "cvPdf": "CV PDF"
+  },
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "blog": "Blog",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Hi, I'm",
+    "subtitle": "Full Stack Developer",
+    "description": "Building amazing digital experiences with modern technologies",
+    "contactBtn": "Contact Me",
+    "projectsBtn": "View My Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I am a passionate developer with expertise in modern web technologies. I love creating beautiful, functional, and user-friendly applications."
+  },
+  "skills": {
+    "title": "My Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools & Others"
+  },
+  "projects": {
+    "title": "My Projects",
+    "viewMore": "View More",
+    "technologies": "Technologies"
+  },
+  "blog": {
+    "title": "Latest Articles",
+    "readMore": "Read More"
+  },
+  "testimonials": {
+    "title": "What People Say"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "message": "Feel free to reach out to me for any inquiries",
+    "email": "Email",
+    "phone": "Phone",
+    "sendMessage": "Send Message"
+  },
+  "footer": {
+    "copyright": "© 2025 KANDE. All rights reserved.",
+    "followMe": "Follow Me",
+    "links": "Quick Links"
+  }
+}
